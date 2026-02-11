@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "613672681701",
+    "project_id": "tiendafb-1f693",
+    "storage_bucket": "tiendafb-1f693.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:613672681701:android:7875d787e8569ce80ed40c",
+        "android_client_info": {
+          "package_name": "com.example.tienda_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWKr0gbZVcc1nGUOObrjyAPH1GlFGuoEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
